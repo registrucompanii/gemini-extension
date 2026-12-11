@@ -54,3 +54,6 @@ default to the last 7 days (at most 31 per call).
 A table: name, CUI, city, registration date, legal form, CAEN activity. Then
 the count, the window and filters used, and a note that sole traders are never
 included and the list carries no contacts. End with the cost line.
+
+Keep this answer a table: no charts. A count per county or per CAEN code as a
+small bar chart only if the user asks for one, drawn from the counts returned.

@@ -62,6 +62,32 @@ In the user's language, with these sections:
 10. Link: the company's `portal_url`.
 11. **Cost** line.
 
+## Charts
+
+Charts are drawn by your app (a chart or diagram in the answer, an artifact
+or a canvas). If your app cannot draw, use tables and the result's `overview`
+block instead. Either way:
+
+- Draw only numbers that came back from the tools, with the year and the unit
+  (lei) on every chart. Never estimate a missing value; show the gap.
+- Space years by date, so a missing year reads as a gap, not as one year's
+  change.
+- Keep each chart small and titled with what it shows; one idea per chart.
+- If the app also shows the Registru Companii company card, do not repeat it
+  as a chart; add what the card does not show.
+
+For this report, when the data is there:
+
+1. Turnover and net result per year (bars or lines), losses below zero.
+2. Net margin per year as a line.
+3. Total debt against equity per year.
+4. Public contract value per year, with the number of awards.
+5. Ownership, only if the user asked for people and `get_company_people` was
+   called: shareholders and their percentages, as returned.
+
+Put each chart in its section of the report. Skip a chart with fewer than two
+years of data; say what is missing instead.
+
 Cite dates. Do not add facts that are not in the results. An empty section
 means nothing is on file, not that there is no risk. Tax arrears: "not on the
 published tax arrears list at <date>", never "no debt".

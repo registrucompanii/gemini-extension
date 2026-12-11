@@ -1,6 +1,6 @@
 {
   "name": "registru-companii",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Research Romanian companies from official public registers: supplier checks, due diligence reports, prospect lists of newly registered companies, and sector or county market overviews. Connects the hosted Registru Companii MCP server (OAuth sign-in, read-only).",
   "contextFileName": "GEMINI.md",
   "mcpServers": {

@@ -55,6 +55,24 @@ Answer in the user's language.
 6. The company's `portal_url`, so the user can verify.
 7. The cost line.
 
+## Charts
+
+Charts are drawn by your app (a chart or diagram in the answer, an artifact
+or a canvas). If your app cannot draw, use tables and the result's `overview`
+block instead. Either way:
+
+- Draw only numbers that came back from the tools, with the year and the unit
+  (lei) on every chart. Never estimate a missing value; show the gap.
+- Space years by date, so a missing year reads as a gap, not as one year's
+  change.
+- Keep each chart small and titled with what it shows; one idea per chart.
+- If the app also shows the Registru Companii company card, do not repeat it
+  as a chart; add what the card does not show.
+
+A supplier check stays short: at most one chart, turnover and net result for
+the years returned, under the verdict. No chart when fewer than two years came
+back.
+
 ## Reading the data
 
 - An empty list means nothing is on file, not that the company is risk-free.

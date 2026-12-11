@@ -57,4 +57,26 @@ In the user's language:
    year.
 6. The cost line.
 
+## Charts
+
+Charts are drawn by your app (a chart or diagram in the answer, an artifact
+or a canvas). If your app cannot draw, use tables and the result's `overview`
+block instead. Either way:
+
+- Draw only numbers that came back from the tools, with the year and the unit
+  (lei) on every chart. Never estimate a missing value; show the gap.
+- Space years by date, so a missing year reads as a gap, not as one year's
+  change.
+- Keep each chart small and titled with what it shows; one idea per chart.
+- If the app also shows the Registru Companii company card, do not repeat it
+  as a chart; add what the card does not show.
+
+For a market overview, when the data is there:
+
+1. The largest players as a bar chart of the ranked figure (turnover by
+   default), with the financial year in the title.
+2. Top 10 share of the sector's turnover, only if both totals came back.
+3. New registrations or insolvencies over time, only if the results give
+   counts per period.
+
 Do not add figures that are not in the results.
